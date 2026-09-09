@@ -1,4 +1,6 @@
 # Excel Bikesales data extraction and analyis.
+<img width="1919" height="959" alt="Screenshot 2026-08-30 162627" src="https://github.com/user-attachments/assets/43ceb29f-8a10-45e9-8047-4333e5e0c3a9" />
+
 <img width="2000" height="2000" alt="image" src="https://github.com/user-attachments/assets/1ab3de37-d19c-4098-b76b-5ac8b2549fed" />
 
 Bike Buyer Analysis  Excel PivotTables &amp; Dashboard: Segmented 1,000+ customer records by demographics (income, age, occupation, commute distance) to identify what drives bike purchase decisions, then built an interactive sales dashboard.
